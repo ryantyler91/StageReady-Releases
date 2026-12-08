@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "com.stageready.personal",
-  "versionCode": 45,
-  "versionName": "5.0.17",
-  "size": 451066,
-  "sha256": "b5ecdb5bca954ffd0273bc46071b1f06ff6b38898324cf3f02edc960a1352920",
-  "url": "https://github.com/ryantyler91/StageReady-Releases/releases/download/android-build-45/StageReady-Android.apk"
+  "versionCode": 68,
+  "versionName": "6.0.19",
+  "size": 3200106,
+  "sha256": "6980dc028ee2f5452cd838485242c27970615c037914f11f653746cba0c97246",
+  "url": "https://github.com/ryantyler91/StageReady-Releases/releases/download/android-build-68/StageReady-Android.apk"
 }
