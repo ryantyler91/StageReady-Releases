@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "package": "com.stageready.personal",
-  "versionCode": 72,
-  "versionName": "6.0.23",
-  "size": 3203590,
-  "sha256": "0507a1ef8dfa00ced69ffb370a451a1bd6f2e7b170ee3a2a9cf02ed982a269ae",
-  "url": "https://github.com/ryantyler91/StageReady-Releases/releases/download/android-build-72/StageReady-Android.apk"
+  "versionCode": 73,
+  "versionName": "6.0.24",
+  "size": 3207190,
+  "sha256": "633ee2cd2f19420d78874063055004c89414cf03c099eddf65c1c5384f18e6e2",
+  "url": "https://github.com/ryantyler91/StageReady-Releases/releases/download/android-build-73/StageReady-Android.apk"
 }
